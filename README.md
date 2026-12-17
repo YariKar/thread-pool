@@ -12,4 +12,4 @@ JDK 17+
 
 # Запуск проекта
 
-java -jar .\target\lockfree-threadpool-1.0-SNAPSHOT.jar 
+java -jar .\lockfree-threadpool-1.0-SNAPSHOT.jar 
